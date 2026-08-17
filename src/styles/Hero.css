@@ -476,20 +476,13 @@
      TAGS
   ========================= */
 
-  .hero-tag-one {
-    top: 5%;
-    left: 3%;
-  }
+  /* Hide decorative tags on mobile */
 
-  .hero-tag-two {
-    top: 42%;
-    right: 3%;
-  }
-
-  .hero-tag-three {
-    bottom: 8%;
-    left: 5%;
-  }
+.hero-tag-one,
+.hero-tag-two,
+.hero-tag-three {
+  display: none;
+}
 }
 
 
