@@ -67,7 +67,7 @@
 .description {
   max-width: 500px;
 
-  margin-bottom: 2.25rem;
+  margin-bottom: 1.25rem;
 
   color: #555;
 
@@ -79,11 +79,11 @@
 /* =========================
    BUTTONS
 ========================= */
-
 .hero-buttons {
   display: flex;
   align-items: center;
   gap: 1rem;
+  margin-top: 1.5rem;
 }
 
 .primary-button,
@@ -393,10 +393,9 @@
 @media (max-width: 650px) {
 
   .hero {
-    padding: 4rem 1.25rem 5rem;
-
-    gap: 3rem;
-  }
+  padding: 3rem 1.25rem 3rem;
+  gap: 2rem;
+}
 
   .hero-content h1 {
     font-size: clamp(3.5rem, 16vw, 5rem);
@@ -409,12 +408,13 @@
   }
 
   .description {
-    font-size: 1rem;
-  }
+  margin-bottom: 1rem;
+  font-size: 1rem;
+}
 
   .hero-buttons {
     flex-direction: column;
-
+ gap: 0.75rem;
     width: 100%;
   }
 
