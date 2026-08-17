@@ -1,0 +1,206 @@
+/* =========================
+   RESUME PAGE
+========================= */
+
+.resume-page {
+  width: 90%;
+  max-width: 1200px;
+
+  margin: 0 auto;
+}
+
+
+/* =========================
+   RESUME HEADER
+========================= */
+
+.resume-header {
+  min-height: 420px;
+
+  padding: 6rem 0 4rem;
+
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+
+  gap: 3rem;
+
+  border-bottom: 2px solid #123F21;
+}
+
+.resume-eyebrow {
+  margin: 0 0 1rem;
+
+  color: #3AAE9E;
+
+  font-size: 0.75rem;
+  font-weight: 800;
+
+  letter-spacing: 0.12em;
+}
+
+.resume-header h1 {
+  margin: 0;
+
+  color: #123F21;
+
+  font-size: clamp(4rem, 8vw, 7rem);
+
+  line-height: 0.9;
+
+  letter-spacing: -0.06em;
+}
+
+.resume-intro {
+  max-width: 520px;
+
+  margin: 1.5rem 0 0;
+
+  color: #555;
+
+  font-size: 1rem;
+
+  line-height: 1.7;
+}
+
+
+/* =========================
+   DOWNLOAD BUTTON
+========================= */
+
+.resume-download {
+  display: inline-flex;
+
+  align-items: center;
+  justify-content: center;
+
+  padding: 0.9rem 1.5rem;
+
+  background: #123F21;
+
+  color: white;
+
+  border-radius: 999px;
+
+  font-size: 0.9rem;
+  font-weight: 700;
+
+  text-decoration: none;
+
+  white-space: nowrap;
+
+  transition:
+    transform 0.3s ease,
+    background 0.3s ease;
+}
+
+.resume-download:hover {
+  transform: translateY(-4px);
+
+  background: #EA9BA1;
+}
+
+
+/* =========================
+   RESUME VIEWER
+========================= */
+
+.resume-viewer {
+  width: 100%;
+
+  margin: 4rem 0 6rem;
+
+  padding: 1rem;
+
+  background: #AABD9B;
+
+  border: 3px solid #123F21;
+
+  border-radius: 20px;
+
+  box-shadow: 10px 10px 0 #EA9BA1;
+}
+
+.resume-viewer iframe {
+  display: block;
+
+  width: 100%;
+
+  height: 1000px;
+
+  border: none;
+
+  border-radius: 10px;
+
+  background: white;
+}
+
+
+/* =========================
+   TABLET
+========================= */
+
+@media (max-width: 800px) {
+
+  .resume-header {
+    min-height: auto;
+
+    padding: 5rem 0 3rem;
+
+    align-items: flex-start;
+
+    flex-direction: column;
+  }
+
+  .resume-download {
+    align-self: flex-start;
+  }
+
+  .resume-viewer {
+    margin-top: 3rem;
+  }
+
+  .resume-viewer iframe {
+    height: 800px;
+  }
+}
+
+
+/* =========================
+   MOBILE
+========================= */
+
+@media (max-width: 600px) {
+
+  .resume-page {
+    width: 88%;
+  }
+
+  .resume-header {
+    padding-top: 4rem;
+  }
+
+  .resume-header h1 {
+    font-size: clamp(3.5rem, 16vw, 5rem);
+  }
+
+  .resume-intro {
+    font-size: 0.95rem;
+  }
+
+  .resume-download {
+    width: 100%;
+  }
+
+  .resume-viewer {
+    margin-bottom: 4rem;
+
+    padding: 0.5rem;
+
+    box-shadow: 6px 6px 0 #EA9BA1;
+  }
+
+  .resume-viewer iframe {
+    height: 650px;
+  }
+}

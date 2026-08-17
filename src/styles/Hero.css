@@ -1,0 +1,517 @@
+.hero {
+  position: relative;
+  width: 100%;
+  max-width: 1300px;
+  min-height: 720px;
+  margin: 0 auto;
+  padding: 5rem 5rem 6rem;
+
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 3rem;
+
+  overflow: hidden;
+}
+
+
+/* =========================
+   HERO CONTENT
+========================= */
+
+.hero-content {
+  position: relative;
+  z-index: 5;
+  width: 48%;
+}
+
+.intro {
+  margin: 0 0 0.75rem;
+
+  color: #EA9BA1;
+
+  font-size: 1rem;
+  font-weight: 700;
+
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.hero-content h1 {
+  margin: 0;
+
+  color: #123F21;
+
+  font-size: clamp(4rem, 6.5vw, 6.5rem);
+  line-height: 0.88;
+
+  letter-spacing: -0.06em;
+}
+
+.hero-content h2 {
+  margin: 1.75rem 0 1.25rem;
+
+  color: #2d2d2d;
+
+  font-size: clamp(1.4rem, 2.2vw, 2.1rem);
+
+  line-height: 1.25;
+
+  font-weight: 600;
+}
+
+.hero-content h2 span {
+  color: #EA9BA1;
+}
+
+.description {
+  max-width: 500px;
+
+  margin-bottom: 2.25rem;
+
+  color: #555;
+
+  font-size: 1.05rem;
+  line-height: 1.7;
+}
+
+
+/* =========================
+   BUTTONS
+========================= */
+
+.hero-buttons {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+
+.primary-button,
+.secondary-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+
+  padding: 0.85rem 1.4rem;
+
+  border-radius: 999px;
+
+  font-size: 0.95rem;
+  font-weight: 700;
+
+  text-decoration: none;
+
+  transition:
+    transform 0.3s ease,
+    background 0.3s ease,
+    color 0.3s ease,
+    border-color 0.3s ease;
+}
+
+.primary-button {
+  background: #123F21;
+  color: white;
+}
+
+.secondary-button {
+  border: 2px solid #123F21;
+
+  color: #123F21;
+
+  background: transparent;
+}
+
+.primary-button:hover,
+.secondary-button:hover {
+  transform: translateY(-4px);
+}
+
+.primary-button:hover {
+  background: #EA9BA1;
+}
+
+.secondary-button:hover {
+  background: #EA9BA1;
+
+  border-color: #EA9BA1;
+
+  color: white;
+}
+
+
+/* =========================
+   PROJECT COLLAGE
+========================= */
+
+.hero-projects {
+  position: relative;
+
+  width: 47%;
+  height: 440px;
+}
+
+
+/* Individual project */
+
+.hero-project {
+  position: absolute;
+
+  overflow: hidden;
+
+  background: white;
+
+  border: 3px solid #123F21;
+  border-radius: 18px;
+
+  box-shadow: 8px 8px 0 #EA9BA1;
+
+  transition:
+    transform 0.4s ease,
+    box-shadow 0.4s ease;
+}
+
+.hero-project img {
+  display: block;
+
+  width: 100%;
+  height: 100%;
+
+  object-fit: cover;
+}
+
+
+/* =========================
+   BOOK LOG
+========================= */
+
+.hero-book {
+  width: 330px;
+  height: 210px;
+
+  top: 10px;
+  right: 15px;
+
+  transform: rotate(3deg);
+
+  z-index: 3;
+}
+
+
+/* =========================
+   MUSIC PLAYER
+========================= */
+
+.hero-music {
+  width: 275px;
+  height: 185px;
+
+  top: 165px;
+  left: 10px;
+
+  transform: rotate(-5deg);
+
+  z-index: 2;
+
+  box-shadow: 8px 8px 0 #AABD9B;
+}
+
+
+/* =========================
+   PLANT APP
+========================= */
+
+.hero-plant {
+  width: 255px;
+  height: 175px;
+
+  bottom: 5px;
+  right: 35px;
+
+  transform: rotate(4deg);
+
+  z-index: 4;
+
+  box-shadow: 8px 8px 0 #3AAE9E;
+}
+
+
+/* =========================
+   PROJECT HOVER
+========================= */
+
+.hero-project:hover {
+  z-index: 10;
+
+  transform:
+    rotate(0deg)
+    translateY(-10px)
+    scale(1.03);
+
+  box-shadow: 12px 12px 0 #EA9BA1;
+}
+
+
+/* =========================
+   DECORATIVE TAGS
+========================= */
+
+.hero-tag {
+  position: absolute;
+
+  z-index: 8;
+
+  padding: 0.4rem 0.75rem;
+
+  border: 2px solid #123F21;
+  border-radius: 8px;
+
+  background: white;
+
+  color: #123F21;
+
+  font-size: 0.7rem;
+  font-weight: 800;
+
+  letter-spacing: 0.05em;
+
+  box-shadow: 3px 3px 0 #EA9BA1;
+}
+
+.hero-tag-one {
+  top: 14%;
+  left: 3%;
+
+  transform: rotate(-5deg);
+}
+
+.hero-tag-two {
+  top: 22%;
+  right: 3%;
+
+  transform: rotate(4deg);
+}
+
+.hero-tag-three {
+  bottom: 13%;
+  left: 42%;
+
+  transform: rotate(-3deg);
+}
+
+
+/* =========================
+   SCROLL INDICATOR
+========================= */
+
+.scroll-indicator {
+  position: absolute;
+
+  bottom: 1.5rem;
+  left: 50%;
+
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+
+  gap: 0.25rem;
+
+  transform: translateX(-50%);
+
+  color: #123F21;
+
+  font-size: 0.75rem;
+  font-weight: 700;
+
+  text-decoration: none;
+
+  transition: transform 0.3s ease;
+}
+
+.scroll-arrow {
+  font-size: 1.4rem;
+}
+
+.scroll-indicator:hover {
+  transform: translateX(-50%) translateY(4px);
+}
+
+
+/* =========================
+   TABLET
+========================= */
+
+@media (max-width: 1000px) {
+
+  .hero {
+    min-height: auto;
+
+    padding: 5rem 2.5rem 6rem;
+
+    flex-direction: column;
+
+    text-align: center;
+  }
+
+  .hero-content {
+    width: 100%;
+    max-width: 750px;
+  }
+
+  .description {
+    margin-left: auto;
+    margin-right: auto;
+  }
+
+  .hero-buttons {
+    justify-content: center;
+  }
+
+  .hero-projects {
+    width: 100%;
+    max-width: 600px;
+    height: 450px;
+  }
+
+  .hero-tag-one {
+    left: 8%;
+  }
+
+  .hero-tag-two {
+    right: 8%;
+  }
+
+  .hero-tag-three {
+    left: 15%;
+  }
+}
+
+
+/* =========================
+   MOBILE
+========================= */
+
+@media (max-width: 650px) {
+
+  .hero {
+    padding: 4rem 1.25rem 5rem;
+
+    gap: 3rem;
+  }
+
+  .hero-content h1 {
+    font-size: clamp(3.5rem, 16vw, 5rem);
+  }
+
+  .hero-content h2 {
+    margin-top: 1.5rem;
+
+    font-size: 1.4rem;
+  }
+
+  .description {
+    font-size: 1rem;
+  }
+
+  .hero-buttons {
+    flex-direction: column;
+
+    width: 100%;
+  }
+
+  .primary-button,
+  .secondary-button {
+    width: 100%;
+    max-width: 280px;
+  }
+
+
+  /* Project collage */
+
+  .hero-projects {
+    height: 370px;
+    width: 100%;
+  }
+
+  .hero-book {
+    width: 240px;
+    height: 155px;
+
+    right: 0;
+  }
+
+  .hero-music {
+    width: 215px;
+    height: 140px;
+
+    left: 0;
+    top: 145px;
+  }
+
+  .hero-plant {
+    width: 205px;
+    height: 135px;
+
+    right: 10px;
+    bottom: 0;
+  }
+
+
+  /* Tags */
+
+  .hero-tag {
+    font-size: 0.6rem;
+  }
+
+  .hero-tag-one {
+    top: 8%;
+    left: 5%;
+  }
+
+  .hero-tag-two {
+    top: 30%;
+    right: 4%;
+  }
+
+  .hero-tag-three {
+    bottom: 8%;
+    left: 5%;
+  }
+}
+
+
+/* =========================
+   SMALL PHONES
+========================= */
+
+@media (max-width: 400px) {
+
+  .hero {
+    padding-left: 1rem;
+    padding-right: 1rem;
+  }
+
+  .hero-projects {
+    height: 310px;
+  }
+
+  .hero-book {
+    width: 205px;
+    height: 132px;
+  }
+
+  .hero-music {
+    width: 180px;
+    height: 118px;
+
+    top: 120px;
+  }
+
+  .hero-plant {
+    width: 170px;
+    height: 112px;
+  }
+
+  .hero-tag-two {
+    display: none;
+  }
+}

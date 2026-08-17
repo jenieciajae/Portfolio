@@ -1,0 +1,741 @@
+/* =========================
+   PROJECT DETAIL
+========================= */
+
+.project-detail {
+  width: 90%;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+
+/* =========================
+   BACK LINK
+========================= */
+
+.back-link {
+  display: inline-block;
+
+  margin-top: 3rem;
+
+  color: #123F21;
+
+  font-size: 0.9rem;
+  font-weight: 700;
+
+  text-decoration: none;
+
+  transition: transform 0.3s ease;
+}
+
+.back-link:hover {
+  transform: translateX(-5px);
+}
+
+
+/* =========================
+   PROJECT HERO
+========================= */
+
+.project-detail-hero {
+  padding: 5rem 0 7rem;
+
+  display: grid;
+  grid-template-columns: 0.8fr 1.2fr;
+
+  align-items: center;
+
+  gap: 5rem;
+}
+
+.project-eyebrow {
+  margin: 0 0 1rem;
+
+  color: #3AAE9E;
+
+  font-size: 0.75rem;
+  font-weight: 800;
+
+  letter-spacing: 0.1em;
+}
+
+.project-detail-heading h1 {
+  margin: 0;
+
+  color: #123F21;
+
+  font-size: clamp(4rem, 7vw, 7rem);
+
+  line-height: 0.88;
+
+  letter-spacing: -0.06em;
+}
+
+.project-detail-intro {
+  max-width: 520px;
+
+  margin-top: 2rem;
+
+  color: #555;
+
+  font-size: 1.1rem;
+
+  line-height: 1.7;
+}
+
+
+/* =========================
+   HERO IMAGE
+========================= */
+
+.project-detail-image {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  padding: 1.5rem;
+
+  background: #AABD9B;
+
+  border: 3px solid #123F21;
+  border-radius: 28px;
+
+  box-shadow: 14px 14px 0 #EA9BA1;
+}
+
+.project-detail-image img {
+  display: block;
+
+  width: 100%;
+  max-width: 330px;
+  height: auto;
+
+  border-radius: 22px;
+
+  border: 3px solid #123F21;
+}
+
+
+/* =========================
+   OVERVIEW
+========================= */
+
+.project-overview {
+  display: grid;
+
+  grid-template-columns: 0.35fr 1fr;
+
+  gap: 4rem;
+
+  padding: 5rem 0;
+
+  border-top: 2px solid #123F21;
+  border-bottom: 2px solid #123F21;
+}
+
+.project-overview-label p {
+  margin: 0;
+
+  color: #123F21;
+
+  font-size: 0.8rem;
+  font-weight: 800;
+
+  letter-spacing: 0.1em;
+}
+
+.project-overview-content {
+  max-width: 750px;
+}
+
+.project-overview-content p {
+  margin: 0 0 1.5rem;
+
+  color: #444;
+
+  font-size: 1.2rem;
+
+  line-height: 1.7;
+}
+
+.project-overview-content p:last-child {
+  margin-bottom: 0;
+}
+
+
+/* =========================
+   PROJECT SECTIONS
+========================= */
+
+.project-section {
+  display: grid;
+
+  grid-template-columns: 0.35fr 1fr;
+
+  gap: 4rem;
+
+  padding: 6rem 0;
+
+  border-bottom: 1px solid #ccc;
+}
+
+.project-section-number {
+  color: #EA9BA1;
+
+  font-size: 1rem;
+  font-weight: 800;
+}
+
+.project-section-content {
+  max-width: 750px;
+}
+
+.project-section-content h2 {
+  margin: 0 0 1.5rem;
+
+  color: #123F21;
+
+  font-size: clamp(2.5rem, 5vw, 4rem);
+
+  line-height: 1;
+
+  letter-spacing: -0.04em;
+}
+
+.project-section-content > p {
+  margin-bottom: 1.25rem;
+
+  color: #444;
+
+  font-size: 1.05rem;
+
+  line-height: 1.7;
+}
+
+/* =========================
+   ROOTED APP SCREENS
+========================= */
+
+.rooted-screens {
+  display: grid;
+
+  grid-template-columns: repeat(3, 1fr);
+
+  gap: 2rem;
+
+  margin-top: 3rem;
+}
+
+.rooted-screen {
+  text-align: center;
+}
+
+.rooted-screen img {
+  display: block;
+
+  width: 100%;
+  max-width: 240px;
+
+  height: auto;
+
+  margin: 0 auto;
+
+  border-radius: 20px;
+
+  border: 2px solid #123F21;
+
+  box-shadow: 8px 8px 0 #EA9BA1;
+}
+
+.rooted-screen h3 {
+  margin: 1.5rem 0 0.5rem;
+
+  color: #123F21;
+
+  font-size: 1.15rem;
+}
+
+.rooted-screen p {
+  max-width: 240px;
+
+  margin: 0 auto;
+
+  color: #666;
+
+  font-size: 0.9rem;
+
+  line-height: 1.5;
+}
+
+/* =========================
+   HIGHLIGHT SECTION
+========================= */
+
+.project-section-highlight {
+  margin-top: 4rem;
+
+  padding: 5rem 3rem;
+
+  background: #AABD9B;
+
+  border: 3px solid #123F21;
+  border-radius: 20px;
+
+  box-shadow: 10px 10px 0 #3AAE9E;
+}
+
+
+/* =========================
+   FEATURES
+========================= */
+
+.feature-list {
+  display: grid;
+
+  grid-template-columns: repeat(2, 1fr);
+
+  gap: 2rem;
+
+  margin-top: 3rem;
+}
+
+.feature-list div {
+  padding-top: 1rem;
+
+  border-top: 2px solid #123F21;
+}
+
+.feature-list span {
+  color: #123F21;
+
+  font-size: 0.75rem;
+  font-weight: 800;
+}
+
+.feature-list h3 {
+  margin: 0.75rem 0 0.5rem;
+
+  color: #123F21;
+
+  font-size: 1.2rem;
+}
+
+.feature-list p {
+  margin: 0;
+
+  color: #444;
+
+  font-size: 0.9rem;
+
+  line-height: 1.5;
+}
+
+
+/* =========================
+   TECHNOLOGY
+========================= */
+
+.project-tech {
+  padding: 6rem 0;
+
+  border-bottom: 2px solid #123F21;
+}
+
+.tech-list {
+  display: flex;
+
+  flex-wrap: wrap;
+
+  gap: 0.75rem;
+}
+
+.tech-list span {
+  padding: 0.7rem 1rem;
+
+  border: 2px solid #123F21;
+  border-radius: 999px;
+
+  color: #123F21;
+
+  font-size: 0.85rem;
+  font-weight: 700;
+}
+
+
+/* =========================
+   ACTIONS
+========================= */
+
+.project-actions {
+  display: flex;
+
+  justify-content: center;
+
+  gap: 1rem;
+
+  padding: 5rem 0;
+}
+
+.project-actions a {
+  display: inline-flex;
+
+  align-items: center;
+  justify-content: center;
+
+  padding: 1rem 1.5rem;
+
+  border-radius: 999px;
+
+  font-weight: 700;
+
+  text-decoration: none;
+
+  transition: all 0.3s ease;
+}
+
+.project-action-primary {
+  background: #123F21;
+
+  color: white;
+}
+
+.project-action-secondary {
+  border: 2px solid #123F21;
+
+  color: #123F21;
+}
+
+.project-action-primary:hover {
+  background: #EA9BA1;
+
+  transform: translateY(-4px);
+}
+
+.project-action-secondary:hover {
+  background: #EA9BA1;
+
+  border-color: #EA9BA1;
+
+  color: white;
+
+  transform: translateY(-4px);
+}
+
+
+/* =========================
+   NEXT PROJECT
+========================= */
+
+.next-project {
+  padding: 4rem 0 6rem;
+
+  text-align: center;
+}
+
+.next-project p {
+  margin: 0 0 1rem;
+
+  color: #3AAE9E;
+
+  font-size: 0.75rem;
+  font-weight: 800;
+
+  letter-spacing: 0.1em;
+}
+
+.next-project a {
+  color: #123F21;
+
+  font-size: clamp(2rem, 5vw, 4rem);
+
+  font-weight: 700;
+
+  text-decoration: none;
+
+  letter-spacing: -0.04em;
+}
+
+.next-project a:hover {
+  color: #EA9BA1;
+}
+
+
+/* =========================
+   TABLET
+========================= */
+
+@media (max-width: 900px) {
+  .project-snapshot {
+  grid-template-columns: repeat(2, 1fr);
+}
+
+.project-snapshot div:nth-child(2) {
+  border-right: none;
+}
+
+.project-snapshot div:nth-child(1),
+.project-snapshot div:nth-child(2) {
+  border-bottom: 1px solid #ccc;
+}
+
+   .rooted-screens {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .project-detail-hero {
+    grid-template-columns: 1fr;
+
+    gap: 3rem;
+  }
+
+  .project-detail-image {
+    max-width: 750px;
+  }
+
+  .project-overview,
+  .project-section {
+    grid-template-columns: 1fr;
+
+    gap: 1.5rem;
+  }
+
+}
+
+
+/* =========================
+   MOBILE
+========================= */
+
+@media (max-width: 600px) {
+.project-snapshot {
+    grid-template-columns: 1fr;
+  }
+
+  .project-snapshot div {
+    border-right: none;
+    border-bottom: 1px solid #ccc;
+  }
+
+  .project-snapshot div:last-child {
+    border-bottom: none;
+  }
+  
+  .rooted-screens {
+    grid-template-columns: 1fr;
+  }
+
+  .rooted-screen img {
+    max-width: 280px;
+  }
+  .project-detail {
+    width: 88%;
+  }
+
+  .back-link {
+    margin-top: 2rem;
+  }
+
+  .project-detail-hero {
+    padding: 4rem 0 5rem;
+  }
+
+  .project-detail-heading h1 {
+    font-size: clamp(3.5rem, 16vw, 5rem);
+  }
+
+  .project-detail-intro {
+    font-size: 1rem;
+  }
+
+  .project-overview,
+  .project-section {
+    padding: 4rem 0;
+  }
+
+  .project-overview-content p {
+    font-size: 1rem;
+  }
+
+  .project-section-highlight {
+    margin-top: 2rem;
+
+    padding: 3rem 1.5rem;
+
+    box-shadow: 6px 6px 0 #3AAE9E;
+  }
+
+  .feature-list {
+    grid-template-columns: 1fr;
+
+    gap: 1.5rem;
+  }
+
+  .project-actions {
+    flex-direction: column;
+
+    padding: 4rem 0;
+  }
+
+  .project-actions a {
+    width: 100%;
+  }
+
+}
+
+/* =========================
+   ROOTED SCREENSHOTS
+========================= */
+
+.rooted-screenshots {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1.5rem;
+  margin-top: 3rem;
+}
+
+.rooted-screenshot-placeholder {
+  aspect-ratio: 9 / 16;
+
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+
+  background: #E8F0E5;
+
+  border: 3px solid #123F21;
+  border-radius: 20px;
+
+  box-shadow: 8px 8px 0 #EA9BA1;
+}
+
+.rooted-screenshot-placeholder span {
+  font-size: 3rem;
+  margin-bottom: 1rem;
+}
+
+.rooted-screenshot-placeholder p {
+  margin: 0;
+
+  color: #123F21;
+
+  font-size: 0.9rem;
+  font-weight: 700;
+}
+
+
+/* MOBILE */
+
+@media (max-width: 600px) {
+
+  .rooted-screenshots {
+    grid-template-columns: 1fr;
+  }
+
+  .rooted-screenshot-placeholder {
+    max-width: 280px;
+    width: 100%;
+    margin: 0 auto;
+  }
+
+}
+
+/* =========================
+   ROOTED HERO
+========================= */
+
+.rooted-hero {
+  aspect-ratio: 4 / 5;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  background: #AABD9B;
+}
+
+.rooted-hero-content {
+  display: flex;
+  flex-direction: column;
+
+  align-items: center;
+  justify-content: center;
+
+  text-align: center;
+
+  padding: 3rem;
+}
+
+.rooted-logo {
+  width: 150px;
+  height: 150px;
+
+  object-fit: contain;
+
+  margin-bottom: 2rem;
+
+  border-radius: 32px;
+}
+
+.rooted-hero-content h2 {
+  margin: 0;
+
+  color: #123F21;
+
+  font-size: 3rem;
+
+  letter-spacing: -0.04em;
+}
+
+.rooted-hero-content p {
+  margin: 0.75rem 0 0;
+
+  color: #123F21;
+
+  font-size: 1rem;
+  font-weight: 600;
+}
+
+.project-snapshot {
+  display: grid;
+
+  grid-template-columns: repeat(4, 1fr);
+
+  border-top: 2px solid #123F21;
+  border-bottom: 2px solid #123F21;
+
+  margin-bottom: 0;
+}
+
+.project-snapshot div {
+  padding: 1.5rem;
+
+  border-right: 1px solid #ccc;
+}
+
+.project-snapshot div:last-child {
+  border-right: none;
+}
+
+.project-snapshot span {
+  display: block;
+
+  margin-bottom: 0.5rem;
+
+  color: #3AAE9E;
+
+  font-size: 0.7rem;
+  font-weight: 800;
+
+  letter-spacing: 0.1em;
+}
+
+.project-snapshot strong {
+  display: block;
+
+  color: #123F21;
+
+  font-size: 0.9rem;
+
+  line-height: 1.4;
+}

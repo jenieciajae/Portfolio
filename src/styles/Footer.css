@@ -1,0 +1,188 @@
+/* =========================
+   FOOTER / CONTACT
+========================= */
+
+.footer {
+  width: 100%;
+
+  margin-top: 5rem;
+  padding: 4.5rem 8% 1.5rem;
+
+  background: #174d2c;
+  color: white;
+}
+
+
+/* =========================
+   FOOTER CONTENT
+========================= */
+
+.footer-content {
+  max-width: 750px;
+
+  margin: 0 auto;
+
+  text-align: center;
+}
+
+.footer-eyebrow {
+  margin: 0 0 1rem;
+
+  color: #f6a9bb;
+
+  font-size: 0.75rem;
+  font-weight: 800;
+
+  letter-spacing: 0.12em;
+}
+
+.footer-content h2 {
+  margin: 0;
+
+  font-size: clamp(2.5rem, 5vw, 4rem);
+
+  line-height: 1;
+
+  letter-spacing: -0.04em;
+}
+
+.footer-content h2 span {
+  color: #f6a9bb;
+}
+
+.footer-description {
+  max-width: 480px;
+
+  margin: 1.25rem auto 1.5rem;
+
+  color: #dce5d8;
+
+  font-size: 0.95rem;
+  line-height: 1.6;
+}
+
+
+/* =========================
+   EMAIL
+========================= */
+
+.footer-email {
+  display: inline-block;
+
+  color: white;
+
+  font-size: 1rem;
+  font-weight: 700;
+
+  text-decoration: none;
+
+  border-bottom: 2px solid #f6a9bb;
+
+  padding-bottom: 0.2rem;
+
+  transition:
+    color 0.3s ease,
+    border-color 0.3s ease;
+}
+
+.footer-email:hover {
+  color: #f6a9bb;
+  border-color: white;
+}
+
+
+/* =========================
+   SOCIAL LINKS
+========================= */
+
+.footer-socials {
+  display: flex;
+  justify-content: center;
+
+  gap: 1.5rem;
+
+  margin-top: 1.5rem;
+}
+
+.footer-socials a {
+  color: white;
+
+  font-size: 0.85rem;
+  font-weight: 700;
+
+  text-decoration: none;
+
+  transition:
+    color 0.3s ease,
+    transform 0.3s ease;
+}
+
+.footer-socials a:hover {
+  color: #f6a9bb;
+
+  transform: translateY(-2px);
+}
+
+
+/* =========================
+   FOOTER BOTTOM
+========================= */
+
+.footer-bottom {
+  max-width: 1200px;
+
+  margin: 4rem auto 0;
+  padding-top: 1.25rem;
+
+  border-top: 1px solid rgba(255, 255, 255, 0.25);
+
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.footer-bottom p {
+  margin: 0;
+
+  color: #cbd8c8;
+
+  font-size: 0.7rem;
+}
+
+
+/* =========================
+   MOBILE
+========================= */
+
+@media (max-width: 768px) {
+
+  .footer {
+    padding: 4rem 6% 1.25rem;
+  }
+
+  .footer-content h2 {
+    font-size: clamp(2.4rem, 11vw, 3.5rem);
+  }
+
+  .footer-description {
+    font-size: 0.9rem;
+  }
+
+  .footer-email {
+    font-size: 0.95rem;
+  }
+
+  .footer-socials {
+    gap: 1.25rem;
+  }
+
+  .footer-bottom {
+    margin-top: 3.5rem;
+
+    flex-direction: column;
+
+    gap: 0.6rem;
+
+    text-align: center;
+  }
+}

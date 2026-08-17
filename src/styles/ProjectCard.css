@@ -1,0 +1,251 @@
+/* =========================
+   PROJECT CARD
+========================= */
+
+.project-card {
+  position: relative;
+
+  width: 100%;
+
+  display: flex;
+  flex-direction: column;
+
+  background: transparent;
+
+  transition: transform 0.4s ease;
+}
+
+
+/* =========================
+   PROJECT IMAGE
+========================= */
+
+.project-image {
+  position: relative;
+
+  width: 100%;
+
+  overflow: hidden;
+
+  border: 3px solid #123F21;
+  border-radius: 18px;
+
+  background: #AABD9B;
+
+  box-shadow: 10px 10px 0 #EA9BA1;
+
+  transition:
+    transform 0.4s ease,
+    box-shadow 0.4s ease;
+}
+
+.project-image img {
+  display: block;
+
+  width: 100%;
+  height: auto;
+
+  transition: transform 0.5s ease;
+}
+
+
+/* Hover */
+
+.project-card:hover .project-image {
+  transform: translateY(-8px);
+
+  box-shadow: 14px 14px 0 #3AAE9E;
+}
+
+.project-card:hover .project-image img {
+  transform: scale(1.025);
+}
+
+
+/* =========================
+   PROJECT INFO
+========================= */
+
+.project-info {
+  padding: 1.5rem 0.5rem 0;
+}
+
+
+/* =========================
+   META
+========================= */
+
+.project-meta {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+
+  margin-bottom: 0.6rem;
+
+  color: #3AAE9E;
+
+  font-size: 0.75rem;
+  font-weight: 800;
+
+  letter-spacing: 0.08em;
+}
+
+
+/* =========================
+   TITLE
+========================= */
+
+.project-card h3 {
+  margin: 0 0 0.75rem;
+
+  color: #123F21;
+
+  font-size: clamp(1.8rem, 3vw, 2.5rem);
+
+  line-height: 1.1;
+
+  letter-spacing: -0.03em;
+}
+
+
+/* =========================
+   DESCRIPTION
+========================= */
+
+.project-description {
+  max-width: 650px;
+
+  margin: 0 0 1rem;
+
+  color: #444;
+
+  font-size: 1rem;
+
+  line-height: 1.6;
+}
+
+
+/* =========================
+   TECHNOLOGY
+========================= */
+
+.tech {
+  margin: 0 0 1.25rem;
+
+  color: #777;
+
+  font-size: 0.85rem;
+  font-weight: 600;
+}
+
+
+/* =========================
+   LINKS
+========================= */
+
+.project-links {
+  display: flex;
+
+  gap: 1.5rem;
+}
+
+.project-links a {
+  position: relative;
+
+  color: #123F21;
+
+  font-size: 0.95rem;
+  font-weight: 700;
+
+  text-decoration: none;
+}
+
+.project-links a::after {
+  content: "";
+
+  position: absolute;
+
+  left: 0;
+  bottom: -4px;
+
+  width: 0;
+  height: 2px;
+
+  background: #EA9BA1;
+
+  transition: width 0.3s ease;
+}
+
+.project-links a:hover::after {
+  width: 100%;
+}
+
+.project-image-link {
+  display: block;
+
+  text-decoration: none;
+
+  color: inherit;
+}.project-image-link {
+  display: block;
+
+  text-decoration: none;
+
+  color: inherit;
+}
+
+
+/* =========================
+   INDIVIDUAL PROJECT COLORS
+========================= */
+
+/* Book Log */
+
+.project-book-log .project-image {
+  background: #f7e9eb;
+
+  box-shadow: 10px 10px 0 #EA9BA1;
+}
+
+
+/* Music Player */
+
+.project-music-player .project-image {
+  background: #e6eee1;
+
+  box-shadow: 10px 10px 0 #AABD9B;
+}
+
+
+/* Plant App */
+
+.project-plant-app .project-image {
+  background: #dcefeb;
+
+  box-shadow: 10px 10px 0 #3AAE9E;
+}
+
+
+/* =========================
+   MOBILE
+========================= */
+
+@media (max-width: 600px) {
+
+  .project-info {
+    padding-top: 1.25rem;
+  }
+
+  .project-card h3 {
+    font-size: 1.8rem;
+  }
+
+  .project-description {
+    font-size: 0.95rem;
+  }
+
+  .project-links {
+    gap: 1.25rem;
+  }
+
+}
