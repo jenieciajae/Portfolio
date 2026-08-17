@@ -393,8 +393,8 @@
 @media (max-width: 650px) {
 
   .hero {
-  padding: 3rem 1.25rem 3rem;
-  gap: 2rem;
+  padding: 3rem 1.25rem 4rem;
+  gap: 3rem;
 }
 
   .hero-content h1 {
@@ -413,10 +413,14 @@
 }
 
   .hero-buttons {
-    flex-direction: column;
- gap: 0.75rem;
-    width: 100%;
-  }
+  flex-direction: column;
+  gap: 1.25rem;
+  width: 100%;
+  align-items: center;
+   margin-top: 1rem;
+  margin-bottom: 1rem;
+}
+}
 
   .primary-button,
   .secondary-button {
@@ -424,6 +428,13 @@
     max-width: 280px;
   }
 
+.primary-button {
+  transform: translateY(12px);
+}
+
+.secondary-button {
+  transform: translateY(-12px);
+}
 
   /* Project collage */
 
